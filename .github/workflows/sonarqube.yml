@@ -95,7 +95,7 @@ jobs:
             -Dsonar.projectKey=${{ env.SONAR_PROJECT_KEY }}
             -Dsonar.projectVersion=${{ github.run_number }}
             -Dsonar.sources=.
-            -Dsonar.exclusions=**/node_modules/**,samples/.runs/**
+            -Dsonar.exclusions=**/node_modules/**,samples/.runs/**,lesson-runner/test/**
             -Dsonar.tests=lesson-runner/test
             -Dsonar.javascript.lcov.reportPaths=lcov.info
             ${{ steps.sonar_args.outputs.extra }}
